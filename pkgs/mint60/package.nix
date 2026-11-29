@@ -14,13 +14,13 @@ let
 
   firmware = stdenvNoCC.mkDerivation (finalAttrs: {
     pname = "mint60-firmware";
-    version = "0.33.8";
+    version = "0.34.8";
 
     src = fetchFromGitHub {
       owner = "qmk";
       repo = "qmk_firmware";
       tag = finalAttrs.version;
-      hash = "sha256-i2dLCDqYCXRMec/VsCUUGDjx2E/16ywuWU/FBfn9hqc=";
+      hash = "sha256-9tDg/B2IBdzihCKTmMgFq0/tBPsH0rKUd11fp7NwKig=";
       fetchSubmodules = true;
     };
 
