@@ -14,10 +14,6 @@ in
   };
 
   config = lib.mkIf cfg.enable {
-    home.packages = [
-      pkgs.mozc
-    ];
-
     programs.emacs = {
       enable = true;
       extraPackages = epkgs: [

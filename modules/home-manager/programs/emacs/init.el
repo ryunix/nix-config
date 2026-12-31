@@ -70,8 +70,7 @@
 (keymap-global-set "C-c f" #'magit-file-dispatch)
 
 ;;; mozc
-(when (executable-find "mozc_emacs_helper")
-  (setopt default-input-method "japanese-mozc"))
+(setopt default-input-method "japanese-mozc")
 
 ;;; treesit
 (with-eval-after-load 'treesit
